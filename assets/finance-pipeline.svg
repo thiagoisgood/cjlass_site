@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Finance pipeline sketch</title>
+  <desc id="desc">A finance pipeline showing payments becoming charts and unpaid alerts.</desc>
+  <defs>
+    <style>
+      .paper { fill: #fff; }
+      .line { fill: none; stroke: #111; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { fill: none; stroke: #111; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .red { fill: #d1493f; }
+      .green { fill: #16845b; }
+      .blue { fill: #246bfe; }
+      .text { fill: #111; font: 800 22px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @media (prefers-reduced-motion: no-preference) {
+        .flow { stroke-dasharray: 14 12; animation: flow 7s linear infinite; }
+        .bar-a { animation: barA 3.8s ease-in-out infinite; transform-origin: 534px 292px; }
+        .bar-b { animation: barB 3.8s ease-in-out infinite; transform-origin: 582px 292px; }
+      }
+      @keyframes flow { to { stroke-dashoffset: -180; } }
+      @keyframes barA { 50% { transform: scaleY(.62); } }
+      @keyframes barB { 50% { transform: scaleY(1.24); } }
+    </style>
+  </defs>
+  <rect class="paper" width="720" height="420"/>
+  <rect class="line" x="62" y="86" width="174" height="218" rx="22"/>
+  <path class="thin" d="M96 136 H202 M96 174 H186 M96 212 H208 M96 250 H176"/>
+  <circle class="green" cx="202" cy="136" r="10"/>
+  <circle class="red" cx="184" cy="250" r="10"/>
+  <path class="line flow" d="M248 194 C318 194 328 126 394 126 C452 126 458 194 512 194"/>
+  <path class="line flow" d="M248 234 C324 234 338 294 410 294 C466 294 480 252 522 252"/>
+  <rect class="line" x="512" y="82" width="152" height="236" rx="20"/>
+  <path class="thin" d="M542 292 V150 M590 292 V118 M638 292 V200 M532 292 H644"/>
+  <rect class="blue bar-a" x="526" y="192" width="28" height="100" rx="8"/>
+  <rect class="green bar-b" x="574" y="138" width="28" height="154" rx="8"/>
+  <rect class="red" x="622" y="226" width="28" height="66" rx="8"/>
+  <path class="line" d="M330 94 L386 64 L444 94"/>
+  <path class="thin" d="M386 64 V162"/>
+  <text class="text" x="62" y="386">FINANCE PIPELINE</text>
+</svg>

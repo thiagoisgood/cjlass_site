@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Course calendar sketch</title>
+  <desc id="desc">A calendar and lesson timeline drawn with animated SVG lines.</desc>
+  <defs>
+    <style>
+      .paper { fill: #fff; }
+      .line { fill: none; stroke: #111; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { fill: none; stroke: #111; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .green { fill: #16845b; }
+      .blue { fill: #246bfe; }
+      .text { fill: #111; font: 800 22px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @media (prefers-reduced-motion: no-preference) {
+        .traveler { animation: travel 5.8s ease-in-out infinite; }
+        .dash { stroke-dasharray: 10 12; animation: dash 8s linear infinite; }
+      }
+      @keyframes dash { to { stroke-dashoffset: -180; } }
+      @keyframes travel {
+        0%, 100% { transform: translateX(0); }
+        50% { transform: translateX(238px); }
+      }
+    </style>
+  </defs>
+  <rect class="paper" width="720" height="420"/>
+  <rect class="line" x="66" y="58" width="354" height="286" rx="22"/>
+  <path class="line" d="M66 122 H420 M128 58 V92 M360 58 V92"/>
+  <path class="thin" d="M112 164 H374 M112 212 H374 M112 260 H374 M112 308 H374"/>
+  <path class="thin" d="M158 142 V332 M224 142 V332 M290 142 V332 M356 142 V332"/>
+  <rect class="green" x="172" y="176" width="104" height="22" rx="11"/>
+  <rect class="blue" x="238" y="272" width="116" height="22" rx="11"/>
+  <path class="line dash" d="M474 116 C560 120 602 172 606 236 C610 302 562 340 488 348"/>
+  <g class="traveler">
+    <circle class="green" cx="474" cy="116" r="12"/>
+  </g>
+  <path class="line" d="M482 92 H632 V154"/>
+  <path class="line" d="M508 318 H632 V256"/>
+  <text class="text" x="66" y="386">COURSE SCHEDULE</text>
+</svg>

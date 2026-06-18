@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Student ledger sketch</title>
+  <desc id="desc">A student profile ledger with contact and payment lines.</desc>
+  <defs>
+    <style>
+      .paper { fill: #fff; }
+      .line { fill: none; stroke: #111; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { fill: none; stroke: #111; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { fill: #246bfe; }
+      .yellow { fill: #d4a017; }
+      .text { fill: #111; font: 800 22px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @media (prefers-reduced-motion: no-preference) {
+        .scan { animation: scan 4.2s ease-in-out infinite; }
+        .draw { stroke-dasharray: 360; stroke-dashoffset: 360; animation: draw 4.8s ease infinite; }
+      }
+      @keyframes scan {
+        0%, 100% { transform: translateY(0); opacity: .25; }
+        50% { transform: translateY(170px); opacity: .75; }
+      }
+      @keyframes draw {
+        0% { stroke-dashoffset: 360; }
+        45%, 100% { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+  <rect class="paper" width="720" height="420"/>
+  <rect class="line" x="74" y="54" width="272" height="292" rx="26"/>
+  <circle class="line" cx="210" cy="142" r="44"/>
+  <path class="line" d="M144 260 C158 218 260 218 276 260"/>
+  <path class="thin" d="M116 298 H304 M116 326 H262"/>
+  <rect class="line" x="410" y="72" width="234" height="238" rx="20"/>
+  <path class="thin" d="M444 116 H606 M444 154 H584 M444 192 H622 M444 230 H572 M444 268 H606"/>
+  <path class="draw" d="M348 186 C384 178 392 142 430 142"/>
+  <path class="draw" d="M348 248 C386 252 396 270 430 270"/>
+  <rect class="scan blue" x="96" y="102" width="228" height="18" rx="9"/>
+  <circle class="yellow" cx="612" cy="116" r="10"/>
+  <text class="text" x="74" y="386">STUDENT LEDGER</text>
+</svg>

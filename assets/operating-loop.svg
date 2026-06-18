@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">CJLASS operating loop</title>
+  <desc id="desc">A black and white technical drawing connecting dashboard, courses, students, and finance.</desc>
+  <defs>
+    <style>
+      :root { --ink: #111; --blue: #246bfe; --green: #16845b; --red: #d1493f; --paper: #fff; }
+      .paper { fill: var(--paper); }
+      .line, .box, .thin { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; }
+      .line { stroke-width: 4; stroke-dasharray: 18 14; }
+      .box { stroke-width: 3; }
+      .thin { stroke-width: 2; }
+      .label { fill: var(--ink); font: 700 18px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .micro { fill: #5d625f; font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .blue { fill: var(--blue); }
+      .green { fill: var(--green); }
+      .red { fill: var(--red); }
+      @media (prefers-reduced-motion: no-preference) {
+        .line { animation: dash 14s linear infinite; }
+        .tick { animation: tick 2.8s ease-in-out infinite; transform-origin: center; }
+      }
+      @keyframes dash { to { stroke-dashoffset: -260; } }
+      @keyframes tick { 50% { transform: translateY(-7px); } }
+    </style>
+  </defs>
+  <rect class="paper" x="0" y="0" width="720" height="620"/>
+  <path class="line" d="M190 148 C310 50 498 94 548 224 C610 386 460 526 302 498 C150 472 84 300 160 178"/>
+  <path class="thin" d="M92 92 H628 M92 528 H628 M92 92 V528 M628 92 V528"/>
+
+  <g class="tick">
+    <rect class="box" x="82" y="92" width="206" height="126" rx="18"/>
+    <path class="thin" d="M112 132 H258 M112 164 H208 M112 190 H238"/>
+    <circle class="blue" cx="248" cy="132" r="8"/>
+    <text class="label" x="112" y="258">DASHBOARD</text>
+    <text class="micro" x="112" y="282">TODAY / WEEK / ALERTS</text>
+  </g>
+
+  <g class="tick">
+    <rect class="box" x="442" y="92" width="196" height="132" rx="18"/>
+    <path class="thin" d="M472 128 H596 M472 158 H568 M472 188 H610"/>
+    <circle class="green" cx="604" cy="158" r="8"/>
+    <text class="label" x="454" y="264">COURSES</text>
+    <text class="micro" x="454" y="288">CALENDAR / STATUS</text>
+  </g>
+
+  <g class="tick">
+    <rect class="box" x="430" y="386" width="210" height="136" rx="18"/>
+    <path class="thin" d="M464 428 H596 M464 458 H558 M464 488 H614"/>
+    <circle class="red" cx="594" cy="428" r="8"/>
+    <text class="label" x="454" y="566">FINANCE</text>
+    <text class="micro" x="454" y="590">INCOME / UNPAID</text>
+  </g>
+
+  <g class="tick">
+    <rect class="box" x="82" y="380" width="214" height="142" rx="18"/>
+    <path class="thin" d="M116 418 H250 M116 448 H214 M116 478 H262"/>
+    <circle class="blue" cx="250" cy="478" r="8"/>
+    <text class="label" x="112" y="566">STUDENTS</text>
+    <text class="micro" x="112" y="590">PROFILE / RATE</text>
+  </g>
+
+  <circle class="box" cx="360" cy="306" r="72"/>
+  <path class="thin" d="M318 306 H402 M360 264 V348"/>
+  <text class="label" x="319" y="414">CJLASS</text>
+</svg>
